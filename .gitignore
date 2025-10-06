@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.swp
+*.swo
+*~
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
